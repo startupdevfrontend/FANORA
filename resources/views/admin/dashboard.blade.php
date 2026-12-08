@@ -50,7 +50,7 @@
                     <tr><th>Criador</th><th class="text-right">Estado</th></tr>
                 </thead>
                 <tbody>
-                    @forelse ($recentCriadores as $user)
+                    @forelse ($recentCreators as $user)
                         <tr>
                             <td>{{ $user->creatorProfile?->display_name ?? $user->name }}</td>
                             <td class="text-right"><x-badge :color="$user->creatorProfile?->verification_status === 'approved' ? 'green' : 'yellow'">{{ ucfirst($user->creatorProfile?->verification_status ?? 'pending') }}</x-badge></td>
