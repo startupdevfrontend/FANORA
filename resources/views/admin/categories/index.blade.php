@@ -10,8 +10,8 @@
         <form method="POST" action="{{ route('admin.categories.store') }}" class="mt-3 grid gap-3 sm:grid-cols-2">
             @csrf
 
-            <x-input name="name" label="Nome" placeholder="Ej. Lifestyle" required />
-            <x-input name="description" label="Descripción (opcional)" :value="''" />
+            <x-input name="name" label="Nome" placeholder="Ex.: Lifestyle" required />
+            <x-input name="description" label="Descrição (opcional)" :value="''" />
             <div class="flex items-end">
                 <x-button type="submit" variant="primary" block>Criar categoria</x-button>
             </div>
@@ -22,7 +22,7 @@
 
     <div class="card p-5 mt-6">
         @if ($items->isEmpty())
-            <x-empty-state title="Sin categorias" />
+            <x-empty-state title="Sem categorias" />
         @else
             <div class="overflow-x-auto">
                 <table class="table-basic">
@@ -31,10 +31,10 @@
                             <th>#</th>
                             <th>Nome</th>
                             <th>Slug</th>
-                            <th class="hidden sm:table-cell">Descripción</th>
+                            <th class="hidden sm:table-cell">Descrição</th>
                             <th class="text-center">Estado</th>
-                            <th class="text-center">Creators</th>
-                            <th class="text-right">Acciones</th>
+                            <th class="text-center">Criadores</th>
+                            <th class="text-right">Ações</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -50,16 +50,16 @@
                                             <div class="w-64">
                                                 <x-input name="name" label="" placeholder="Nome" :value="$category->name" inputClass="input-base" />
                                             </div>
-                                            <button class="btn-ghost sm mt-5">Guardar</button>
+                                            <button class="btn btn-ghost btn-sm mt-5">Salvar</button>
                                         </div>
 
                                         <div class="w-64">
-                                            <x-input name="description" label="" placeholder="Descripción (opcional)" :value="$category->description" inputClass="input-base" />
+                                            <x-input name="description" label="" placeholder="Descrição (opcional)" :value="$category->description" inputClass="input-base" />
                                         </div>
 
                                         <label class="mt-1 flex items-center gap-2 text-sm">
                                             <input type="checkbox" name="is_active" value="1" @checked($category->is_active) class="h-4 w-4 accent-brand-magenta">
-                                            Activo
+                                            Ativo
                                         </label>
                                     </form>
                                 </td>
@@ -68,14 +68,14 @@
                                     <span class="text-sm text-brand-muted">{{ str($category->description)->limit(40) ?: '—' }}</span>
                                 </td>
                                 <td class="align-top text-center">
-                                    <x-badge :color="$category->is_active ? 'green' : 'red'">{{ $category->is_active ? 'Activo' : 'Desactivado' }}</x-badge>
+                                    <x-badge :color="$category->is_active ? 'green' : 'red'">{{ $category->is_active ? 'Ativo' : 'Desativado' }}</x-badge>
                                 </td>
                                 <td class="align-top text-center">{{ $category->creators_count ?? $category->creators?->count() ?? 0 }}</td>
                                 <td class="align-top text-right">
-                                    <form method="POST" action="{{ route('admin.categories.destroy', $category) }}" onsubmit="return confirm('Eliminar esta categoria?');" class="flex justify-end">
+                                    <form method="POST" action="{{ route('admin.categories.destroy', $category) }}" onsubmit="return confirm('Excluir esta categoria?');" class="flex justify-end">
                                         @csrf
                                         @method('DELETE')
-                                        <button class="btn-danger sm">Eliminar</button>
+                                        <button class="btn btn-danger btn-sm">Excluir</button>
                                     </form>
                                 </td>
                             </tr>

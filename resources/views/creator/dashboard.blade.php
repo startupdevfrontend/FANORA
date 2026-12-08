@@ -5,7 +5,7 @@
             <x-page-title>Painel do creator</x-page-title>
             <p class="mt-1 text-sm text-brand-muted">Bem-vindo de volta, {{ auth()->user()->name }}.</p>
         </div>
-        <a href="{{ route('creator.posts.create') }}" class="btn-primary sm">+ Nova publicação</a>
+        <a href="{{ route('creator.posts.create') }}" class="btn btn-primary btn-sm">+ Nova publicação</a>
     </div>
 
     <div class="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
@@ -65,7 +65,7 @@
         <div class="card p-5 sm:col-span-2">
             <div class="flex items-center justify-between">
                 <h2 class="text-lg font-semibold">Últimas transações</h2>
-                <a href="{{ route('creator.earnings') }}" class="text-sm text-brand-magenta">Ver todas →</a>
+                <a href="{{ route('creator.earnings') }}" class="inline-flex min-h-10 items-center text-sm text-brand-magenta underline-offset-4 hover:underline">Ver todas →</a>
             </div>
 
             <div class="mt-3 overflow-x-auto">
@@ -78,8 +78,8 @@
                                 <th>Data</th>
                                 <th>Bruto</th>
                                 <th>Comissão</th>
-                                <th class="text-right">Neto</th>
-                                <th>Estado</th>
+                                <th class="text-right">Líquido</th>
+                                <th>Status</th>
                             </tr>
                         </thead>
                         <tbody>

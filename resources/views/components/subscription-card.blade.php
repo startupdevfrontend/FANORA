@@ -41,7 +41,7 @@
               onsubmit="return confirm('Cancelar esta assinatura? Perderás el acceso exclusivo.');">
             @csrf
             @method('DELETE')
-            <button class="btn-danger sm w-full">Cancelar assinatura</button>
+            <button class="btn btn-danger btn-sm w-full">Cancelar assinatura</button>
         </form>
     @endif
 </div>

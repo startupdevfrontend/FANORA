@@ -1,8 +1,8 @@
-<x-layouts.dashboard title="Ganhancias — FANORA" :active="'earnings'">
+<x-layouts.dashboard title="Ganhos — FANORA" :active="'earnings'">
 
     <div class="mb-6">
-        <x-page-title>Ganhancias</x-page-title>
-        <p class="mt-1 text-sm text-brand-muted">Saldo acumulado de tus assinaturas.</p>
+        <x-page-title>Ganhos</x-page-title>
+        <p class="mt-1 text-sm text-brand-muted">Saldo acumulado das suas assinaturas.</p>
     </div>
 
     <div class="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
@@ -14,14 +14,14 @@
 
     <div class="mt-8 card p-5">
         <h2 class="text-lg font-semibold">Solicitar saque</h2>
-        <p class="mt-1 text-sm text-brand-muted">Valor disponível para levantamento: <strong class="text-white">R$ {{ number_format($netCents / 100, 2, ',', '.') }}</strong>.</p>
+        <p class="mt-1 text-sm text-brand-muted">Valor disponível para saque: <strong class="text-white">R$ {{ number_format($netCents / 100, 2, ',', '.') }}</strong>.</p>
 
         @php($hasPendingPayout = $payouts->where('status', 'pending')->isNotEmpty())
 
         @if ($netCents <= 0)
-            <x-alert type="warning" class="mt-3">Sin saldo disponível para saque neste período.</x-alert>
+            <x-alert type="warning" class="mt-3">Sem saldo disponível para saque neste período.</x-alert>
         @elseif ($hasPendingPayout)
-            <x-alert type="info" class="mt-3">Ya tienes um saque pendente para este período.</x-alert>
+            <x-alert type="info" class="mt-3">Você já tem um saque pendente para este período.</x-alert>
         @else
             <form method="POST" action="{{ route('creator.earnings.payout') }}" class="mt-4">
                 @csrf
@@ -31,10 +31,10 @@
     </div>
 
     <div class="mt-8 card p-5">
-        <h2 class="text-lg font-semibold">Transacciones</h2>
+        <h2 class="text-lg font-semibold">Transações</h2>
 
         @if ($transactions->isEmpty())
-            <p class="py-4 text-sm text-brand-muted">Sin transacciones.</p>
+            <p class="py-4 text-sm text-brand-muted">Sem transações.</p>
         @else
             <div class="overflow-x-auto">
                 <table class="table-basic">
@@ -45,8 +45,8 @@
                             <th>Bruto</th>
                             <th>Comissão</th>
                             <th>Taxas</th>
-                            <th class="text-right">Neto</th>
-                            <th>Estado</th>
+                            <th class="text-right">Líquido</th>
+                            <th>Status</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -80,8 +80,8 @@
                             <th>Período</th>
                             <th class="text-right">Bruto</th>
                             <th class="text-right">Taxas</th>
-                            <th class="text-right">Neto</th>
-                            <th>Estado</th>
+                            <th class="text-right">Líquido</th>
+                            <th>Status</th>
                             <th>Solicitado</th>
                             <th>Pago</th>
                         </tr>

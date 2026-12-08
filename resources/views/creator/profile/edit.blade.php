@@ -16,13 +16,13 @@
 
     @if ($profile->isPending() && $profile->id)
         <x-alert type="warning">
-            Tu solicitud de verificación está <strong>pendiente</strong>. Configura tudo; a monetização se activa após a aprovação.
+            Sua solicitação de verificação está <strong>pendente</strong>. Configure tudo; a monetização é ativada após a aprovação.
         </x-alert>
     @endif
 
     @unless ($profile->isApproved() && $profile->id)
         <x-alert type="warning" class="mt-4">
-            Tu cuenta ainda não está verificada. <a class="underline" href="{{ route('creator.verification') }}">Solicita a verificação</a> para poder monetizar.
+            Sua conta ainda não está verificada. <a class="underline" href="{{ route('creator.verification') }}">Solicite a verificação</a> para poder monetizar.
         </x-alert>
     @endunless
 
@@ -32,14 +32,14 @@
 
         <div class="space-y-4 lg:col-span-2">
             <x-input name="display_name" label="Nome público" hint="Nome como aparecerá publicamente." :value="$profile->display_name ?? $creator->name" />
-            <x-textarea name="tagline" rows="2" label="Frase de efeito" hint="Curta y enganadora." :value="$profile->tagline" />
+            <x-textarea name="tagline" rows="2" label="Frase de efeito" hint="Curta e chamativa." :value="$profile->tagline" />
 
             <x-select
                 name="subscription_price_cents"
                 label="Preço da assinatura"
                 :options="$priceList"
                 :value="$profile->subscription_price_cents"
-                placeholder="Seleccionar preço"
+                placeholder="Selecionar preço"
             />
 
             <fieldset class="space-y-1.5">
@@ -47,7 +47,7 @@
                 <div class="flex flex-wrap gap-2.5">
                     @foreach ($categories as $category)
                         @php($id = $category->slug)
-                        <label class="flex items-center gap-2 rounded-xl border border-brand-border bg-brand-surface px-3 py-2 text-sm hover:bg-brand-card cursor-pointer">
+                        <label class="flex min-h-10 cursor-pointer items-center gap-2 rounded-xl border border-brand-border bg-brand-surface px-3 py-2 text-sm transition-colors duration-200 hover:bg-brand-card has-[:focus-visible]:border-brand-magenta has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand-magenta/25">
                             <input type="checkbox" name="categories[]" value="{{ $category->id }}"
                                 @checked(in_array($category->id, $selectedCategories))
                                 class="h-4 w-4 accent-brand-magenta">
@@ -66,21 +66,21 @@
         </div>
 
         <div>
-            <p class="text-sm font-medium">Tu perfil público</p>
-            <p class="mt-1 text-sm text-brand-muted">URL do teu perfil:</p>
-            <a href="{{ route('creator.show', $creator->username) }}" class="mt-1 block break-all text-sm text-brand-magenta">
+            <p class="text-sm font-medium">Seu perfil público</p>
+            <p class="mt-1 text-sm text-brand-muted">URL do seu perfil:</p>
+            <a href="{{ route('creator.show', $creator->username) }}" class="mt-1 block break-all text-sm text-brand-magenta underline-offset-4 hover:underline">
                 {{ route('creator.show', $creator->username) }}
             </a>
         </div>
     </div>
 
     <div class="mt-6 flex items-center gap-3">
-        <x-button type="submit" variant="primary">Guardar perfil</x-button>
+        <x-button type="submit" variant="primary">Salvar perfil</x-button>
 
         @if ($profile->isPending() && $profile->id)
             <x-badge color="yellow">Pendente de aprovação</x-badge>
         @elseif ($profile->isApproved() && $profile->id)
-            <x-badge color="green">Verificado — monetização activa</x-badge>
+            <x-badge color="green">Verificado — monetização ativa</x-badge>
         @endif
     </div>
 </form>

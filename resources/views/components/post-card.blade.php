@@ -41,7 +41,7 @@
                         <source src="{{ $mediaUrls[$media->id] ?? '' }}" type="{{ $media->mime_type }}">
                     </video>
                 @else
-                    <img src="{{ $mediaUrls[$media->id] ?? '' }}" alt="" loading="lazy" class="w-full">
+                    <img src="{{ $mediaUrls[$media->id] ?? '' }}" alt="{{ \Illuminate\Support\Str::limit(strip_tags($post->body ?? ''), 80) }}" loading="lazy" class="w-full">
                 @endif
             </figure>
         @endforeach
@@ -64,7 +64,7 @@
                 </div>
                 <h3 class="mt-3 text-lg font-bold text-white">Conteúdo exclusivo para assinantes</h3>
                 <p class="mt-2 text-sm text-brand-muted">Desbloqueie este post e todo o conteúdo exclusivo assinando o plano.</p>
-                <a href="{{ route('creator.show', $post->user->username) }}#subscribe" class="btn-primary mt-5 w-full shadow-lg shadow-brand-magenta/20">
+                <a href="{{ route('creator.show', $post->user->username) }}#subscribe" class="btn btn-primary btn-md mt-5 w-full shadow-lg shadow-brand-magenta/20">
                     <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
                     Assinar agora
                 </a>

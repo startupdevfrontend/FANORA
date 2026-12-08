@@ -1,8 +1,8 @@
-<x-layouts.dashboard title="Transacciones — FANORA" admin="true" :active="'transactions'">
+<x-layouts.dashboard title="Transações — FANORA" admin="true" :active="'transactions'">
 
     <div class="mb-6">
-        <x-page-title>Transacciones</x-page-title>
-        <p class="mt-1 text-sm text-brand-muted">Movimientos financeiros da plataforma.</p>
+        <x-page-title>Transações</x-page-title>
+        <p class="mt-1 text-sm text-brand-muted">Movimentações financeiras da plataforma.</p>
     </div>
 
     <div class="grid gap-5 mb-6 sm:grid-cols-2 xl:grid-cols-3">
@@ -15,7 +15,7 @@
 
     <div class="card p-5">
         @if ($items->isEmpty())
-            <x-empty-state title="Sin transacciones" />
+            <x-empty-state title="Sem transações" />
         @else
             <div class="overflow-x-auto">
                 <table class="table-basic">
@@ -23,14 +23,14 @@
                         <tr>
                             <th>#</th>
                             <th>Assinante</th>
-                            <th>Creator</th>
+                            <th>Criador</th>
                             <th class="text-right">Bruto</th>
                             <th class="text-right">Comissão</th>
                             <th class="text-right">Taxas</th>
-                            <th class="text-right">Neto creator</th>
-                            <th>Proveedor</th>
+                            <th class="text-right">Líquido do criador</th>
+                            <th>Provedor</th>
                             <th>Estado</th>
-                            <th class="text-right">Pago el</th>
+                            <th class="text-right">Pago em</th>
                         </tr>
                     </thead>
                     <tbody>

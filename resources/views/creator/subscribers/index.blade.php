@@ -14,7 +14,7 @@
     @php($items = $subs->getCollection())
 
     @if ($items->isEmpty())
-        <x-empty-state title="Sin assinantes apenas" description="Compartilhe seu perfil público para atrair teus primeiros fãs." />
+        <x-empty-state title="Sem assinantes ainda" description="Compartilhe seu perfil público para atrair seus primeiros fãs." />
     @else
         <div class="card p-5">
             <div class="overflow-x-auto">
@@ -23,7 +23,7 @@
                         <tr>
                             <th>Assinante</th>
                             <th class="text-right">Mensalidade</th>
-                            <th>Comenzó</th>
+                            <th>Início</th>
                             <th>Vence</th>
                             <th>Estado</th>
                         </tr>

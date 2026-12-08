@@ -14,6 +14,8 @@
         @if ($required) required @endif
         @if ($disabled) disabled @endif
         @if ($hasError) aria-invalid="true" @endif
+        @php($describedBy = collect([$hint ? 'hint_'.$id : null, $hasError ? 'error_'.$id : null])->filter()->implode(' '))
+        @if ($describedBy) aria-describedby="{{ $describedBy }}" @endif
     >
         @if ($placeholder)
             <option value="">{{ $placeholder }}</option>
@@ -30,6 +32,6 @@
     @endif
 
     @error($name)
-        <p class="mt-1 text-xs text-red-400">{{ $message }}</p>
+        <p id="error_{{ $id }}" role="alert" class="mt-1 text-xs text-red-400">{{ $message }}</p>
     @enderror
 </div>

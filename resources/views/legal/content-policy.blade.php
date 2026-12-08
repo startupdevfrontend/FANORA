@@ -1,81 +1,80 @@
 <x-layouts.app
     title="Política de Conteúdo"
-    description="Reglas que determinam qué contenido está permitido y qué está estrictamente proibido en FANORA."
+    description="Regras que determinam qual conteúdo é permitido e o que é estritamente proibido na FANORA."
 >
     <div class="mx-auto w-full max-w-prose">
         <div class="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-brand-magenta/15 via-transparent to-brand-purple/15 p-8 backdrop-blur-sm">
-            <div class="absolute -top-24 -right-24 h-48 w-48 rounded-full bg-brand-magenta/20 blur-3xl"></div>
-            <div class="absolute -bottom-24 -left-24 h-48 w-48 rounded-full bg-brand-purple/20 blur-3xl"></div>
+            <div class="hero-glow pointer-events-none absolute inset-0" aria-hidden="true"></div>
             <div class="relative">
-                <h1 class="text-3xl font-black tracking-tight text-white sm:text-4xl">Política de Conteúdo</h1>
-                <p class="mt-3 text-sm text-brand-muted sm:text-base">FANORA prioriza la seguridad, el consentimiento y la legalidad.</p>
+                <x-page-title>Política de Conteúdo</x-page-title>
+                <p class="mt-3 text-sm text-brand-muted sm:text-base">A FANORA prioriza a segurança, o consentimento e a legalidade.</p>
             </div>
         </div>
 
         <div class="card mt-6 p-6 sm:p-8">
             <x-alert type="error">
-                <strong class="font-semibold">Estrictamente proibido:</strong>
+                <strong class="font-semibold">Estritamente proibido:</strong>
                 <ul class="mt-2 list-disc space-y-1.5 pl-5">
-                    <li>Conteúdo que involucre menores de idade.</li>
-                    <li>Explotación sexual o conteúdo sin consentimiento.</li>
-                    <li>Violência sexual o su promoción.</li>
-                    <li>Cualquier contenido ilegal.</li>
+                    <li>Conteúdo que envolva menores de idade.</li>
+                    <li>Exploração sexual ou conteúdo sem consentimento.</li>
+                    <li>Violência sexual ou sua promoção.</li>
+                    <li>Qualquer conteúdo ilegal.</li>
                 </ul>
             </x-alert>
 
-            <h2 class="mt-8 text-xl font-bold tracking-tight text-white sm:text-2xl">1. Nuestro compromiso</h2>
+            <h2 class="mt-8 text-xl font-bold tracking-tight text-white sm:text-2xl">1. Nosso compromisso</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                FANORA se compromete a mantener uma plataforma segura para mayores de 18 años. Trabajamos con
-                moderación activa y herramientas de denuncia para retirar rápidamente el contenido que viole
+                A FANORA se compromete a manter uma plataforma segura para maiores de 18 anos. Trabalhamos com
+                moderação ativa e ferramentas de denúncia para retirar rapidamente o conteúdo que viole
                 esta política.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">2. Conteúdo aceptable</h2>
-            <p class="mt-4 leading-relaxed text-brand-muted">Está permitido publicar conteúdo original, consensuado e legal, incluyendo:</p>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">2. Conteúdo aceitável</h2>
+            <p class="mt-4 leading-relaxed text-brand-muted">É permitido publicar conteúdo original, consensuado e legal, incluindo:</p>
             <ul class="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-brand-muted">
-                <li>Fotografías, vídeos e textos exclusivos creados pelo próprio creator.</li>
+                <li>Fotografias, vídeos e textos exclusivos criados pelo próprio criador.</li>
                 <li>Conteúdo para adultos consensuado entre adultos.</li>
-                <li>Conversaciones, live streams y material exclusivo para assinantes.</li>
+                <li>Conversas, transmissões ao vivo e material exclusivo para assinantes.</li>
             </ul>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">3. Conteúdo estrictamente proibido</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">3. Conteúdo estritamente proibido</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Cualquier contenido que involucre menores, explotación, violência sexual o sea ilegal está
-                estrictamente proibido, tenga o consentimiento o no. Esto incluye:
+                Qualquer conteúdo que envolva menores, exploração, violência sexual ou seja ilegal está
+                estritamente proibido, com ou sem consentimento. Isso inclui:
             </p>
             <ul class="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-brand-muted">
-                <li>Material de abuso o explotación sexual de menores.</li>
-                <li>Contenido que promueva la violência sexual o la agresión.</li>
-                <li>Contenido obtenido sin consentimiento o que viole la intimidad de terceros.</li>
-                <li>Tráfico, drogas o cualquier actividad ilegal.</li>
+                <li>Material de abuso ou exploração sexual de menores.</li>
+                <li>Conteúdo que promova violência sexual ou agressão.</li>
+                <li>Conteúdo obtido sem consentimento ou que viole a intimidade de terceiros.</li>
+                <li>Tráfico, drogas ou qualquer atividade ilegal.</li>
             </ul>
 
             <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">4. Moderação</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Todo el contenido puede ser revisado por nuestra equipo de moderação, de forma preventiva o a
-                posteriori. Si se detecta una infracción, el contenido se retira y la cuenta queda sujeta a
-                sanciones.
+                Todo o conteúdo pode ser revisado pela nossa equipe de moderação, de forma preventiva ou
+                posterior. Se for detectada uma infração, o conteúdo será retirado e a conta ficará sujeita a
+                sanções.
             </p>
 
             <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">5. Denúncias</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Si encuentras contenido que viole esta política, denuncia lo através del
-                <a href="{{ route('contact') }}" class="font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 hover:text-white hover:decoration-white">formulário de contato</a>
-                indicando el motivo y el enlace del conteúdo. Todas las denúncias se revisan con prioridade.
+                Se encontrar conteúdo que viole esta política, denuncie pelo
+                <a href="{{ route('contact') }}" class="rounded-sm font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 outline-brand-magenta hover:text-white hover:decoration-white focus-visible:outline-2">formulário de contato</a>,
+                indicando o motivo e o link do conteúdo. Todas as denúncias são revisadas com prioridade.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">6. Suspensión de cuenta</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">6. Suspensão de conta</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Dependiendo de la gravedad e reincidencia de las infracciones, la cuenta puede ser suspendida
-                temporal o definitivamente, y las cobranças pendientes se gestionan conforme a los términos.
+                Dependendo da gravidade e da reincidência das infrações, a conta pode ser suspensa
+                temporariamente ou definitivamente, e as cobranças pendentes são tratadas conforme os termos.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">7. Apelaciones</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">7. Apelações</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Si consideras que el retiro de tu conteúdo o la sanción fue un error, puedes presentar una apelación
-                por el formulário de
-                <a href="{{ route('contact') }}" class="font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 hover:text-white hover:decoration-white">contato</a>
-                com uma explicación detallada.
+                Se considerar que a remoção do seu conteúdo ou a sanção foi um erro, você pode apresentar uma apelação
+                pelo formulário de
+                <a href="{{ route('contact') }}" class="rounded-sm font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 outline-brand-magenta hover:text-white hover:decoration-white focus-visible:outline-2">contato</a>
+                com uma explicação detalhada.
             </p>
         </div>
     </div>

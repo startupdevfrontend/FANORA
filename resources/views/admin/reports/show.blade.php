@@ -19,10 +19,10 @@
                 <dt class="text-brand-muted">Motivo</dt>
                 <dd>{{ $report->reason->label() }}</dd>
 
-                <dt class="text-brand-muted">Reporte por</dt>
+                <dt class="text-brand-muted">Denunciado por</dt>
                 <dd>{{ $report->reporter?->name ?? '—' }} ({{ $report->reporter?->username ?? '—' }})</dd>
 
-                <dt class="text-brand-muted">Enviado el</dt>
+                <dt class="text-brand-muted">Enviado em</dt>
                 <dd>{{ $report->created_at->format('d/m/Y H:i') }}</dd>
             </dl>
 
@@ -49,7 +49,7 @@
             @endif
 
             @if ($profileLink)
-                <a href="{{ route('creator.show', $profileLink) }}" class="mt-4 inline-block text-sm text-brand-magenta underline">Ver perfil do contenido →</a>
+                <a href="{{ route('creator.show', $profileLink) }}" class="mt-4 inline-block text-sm text-brand-magenta underline">Ver perfil do conteúdo →</a>
             @endif
         </div>
 
@@ -67,16 +67,16 @@
                         ['value' => 'pending', 'label' => 'Pendente'],
                         ['value' => 'reviewing', 'label' => 'Em análise'],
                         ['value' => 'resolved', 'label' => 'Resolvida'],
-                        ['value' => 'rejected', 'label' => 'Rechazada'],
+                        ['value' => 'rejected', 'label' => 'Rejeitada'],
                     ]"
                     :value="$report->status->value"
                     required
                 />
 
-                <x-textarea name="moderator_note" rows="3" label="Observación (visíbil para o denunciante)" placeholder="Detalhes do que foi feito…" :value="$report->moderator_note" />
+                <x-textarea name="moderator_note" rows="3" label="Observação (visível para o denunciante)" placeholder="Detalhes do que foi feito…" :value="$report->moderator_note" />
 
                 <div class="pt-2">
-                    <x-button type="submit" variant="primary" block>Actualizar denúncia</x-button>
+                    <x-button type="submit" variant="primary" block>Atualizar denúncia</x-button>
                 </div>
             </form>
         </div>

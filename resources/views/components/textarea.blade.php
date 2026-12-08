@@ -16,7 +16,8 @@
         @if ($required) required @endif
         @if ($disabled) disabled @endif
         @if ($maxlength) maxlength="{{ $maxlength }}" @endif
-        @if ($hint) aria-describedby="hint_{{ $id }}" @endif
+        @php($describedBy = collect([$hint ? 'hint_'.$id : null, $hasError ? 'error_'.$id : null])->filter()->implode(' '))
+        @if ($describedBy) aria-describedby="{{ $describedBy }}" @endif
         @if ($hasError) aria-invalid="true" @endif
     >{{ old($name, $value) }}</textarea>
 
@@ -25,6 +26,6 @@
     @endif
 
     @error($name)
-        <p class="mt-1 text-xs text-red-400">{{ $message }}</p>
+        <p id="error_{{ $id }}" role="alert" class="mt-1 text-xs text-red-400">{{ $message }}</p>
     @enderror
 </div>

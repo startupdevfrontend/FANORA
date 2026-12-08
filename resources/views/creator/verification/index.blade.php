@@ -2,7 +2,7 @@
 
     <div class="mb-6">
         <x-page-title>Verificação de creator</x-page-title>
-        <p class="mt-1 text-sm text-brand-muted">Para monetizar, precisas de uma conta verificada.</p>
+        <p class="mt-1 text-sm text-brand-muted">Para monetizar, você precisa de uma conta verificada.</p>
     </div>
 
     @php($verification = $user->creatorVerifications()->latest()->first())
@@ -13,17 +13,17 @@
                 <x-badge color="green">Aprovado</x-badge>
                 <span class="text-sm text-brand-muted">Verificado em {{ $verification->reviewed_at->format('d/m/Y') }}</span>
             </div>
-            <p class="mt-2 text-sm text-brand-muted">Tu cuenta está verificada y puedes publicar contenido exclusivo.</p>
+            <p class="mt-2 text-sm text-brand-muted">Sua conta está verificada e você pode publicar conteúdo exclusivo.</p>
         </div>
     @elseif ($verification && $verification->status->value === 'rejected')
         <div class="card p-5">
-            <x-badge color="red">Rechazado</x-badge>
+            <x-badge color="red">Rejeitado</x-badge>
             <p class="mt-2 text-sm text-brand-muted">Motivo: {{ $verification->rejected_reason }}</p>
-            <p class="mt-1 text-sm text-brand-muted">Podes enviar una nova solicitação corrigindo o problema.</p>
+            <p class="mt-1 text-sm text-brand-muted">Você pode enviar uma nova solicitação corrigindo o problema.</p>
         </div>
     @else
         <x-alert type="info" class="mb-4">
-            A verificação permite monetizar. Os documentos são almacenados de forma segura y son eliminados tras 30 días de la revisão (LGPD).
+            A verificação permite monetizar. Os documentos são armazenados de forma segura e são eliminados após 30 dias da revisão (LGPD).
         </x-alert>
 
         <form method="POST" action="{{ route('creator.verification.store') }}" enctype="multipart/form-data" class="card p-6">
@@ -39,13 +39,13 @@
                     ['value' => 'passport', 'label' => 'Passaporte'],
                     ['value' => 'other', 'label' => 'Outro'],
                 ]"
-                placeholder="Seleccionar tipo"
+                placeholder="Selecionar tipo"
                 required
             />
 
-            <x-input name="document" type="file" label="Documento (PDF, JPG ou PNG — até 10 MB)" hint="Apenas para validación. Nunca compartilhamos." required />
+            <x-input name="document" type="file" label="Documento (PDF, JPG ou PNG — até 10 MB)" hint="Apenas para validação. Nunca compartilhamos." required />
 
-            <x-textarea name="notes" rows="3" label="Observaciones (opcional)" placeholder="Explica algo que o moderador precise saber." />
+            <x-textarea name="notes" rows="3" label="Observações (opcional)" placeholder="Conte algo que o moderador precise saber." />
 
             <x-button type="submit" variant="primary" class="mt-6">Enviar solicitação</x-button>
         </form>

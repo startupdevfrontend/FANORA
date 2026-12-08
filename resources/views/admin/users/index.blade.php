@@ -12,7 +12,7 @@
 
     <div class="card p-5">
         @if ($items->isEmpty())
-            <x-empty-state title="Sin usuarios" />
+            <x-empty-state title="Sem usuários" />
         @else
             <div class="overflow-x-auto">
                 <table class="table-basic">
@@ -23,8 +23,8 @@
                             <th class="hidden sm:table-cell">E-mail</th>
                             <th class="hidden sm:table-cell">Perfil</th>
                             <th>Estado</th>
-                            <th>Rol</th>
-                            <th class="text-right">Acciones</th>
+                            <th>Função</th>
+                            <th class="text-right">Ações</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -40,23 +40,23 @@
                                 </td>
                                 <td class="hidden sm:table-cell text-sm text-brand-muted">{{ str($user->email)->limit(30) }}</td>
                                 <td class="hidden sm:table-cell">
-                                    <x-badge :color="$user->creatorProfile ? 'magenta' : 'neutral'">{{ $user->creatorProfile ? 'Creator' : '—' }}</x-badge>
+                                    <x-badge :color="$user->creatorProfile ? 'magenta' : 'neutral'">{{ $user->creatorProfile ? 'Criador' : '—' }}</x-badge>
                                 </td>
                                 <td><x-badge :color="$user->is_active ? 'green' : 'red'">{{ $user->is_active ? 'Ativo' : 'Desativado' }}</x-badge></td>
                                 <td class="capitalize">{{ $user->role->label() }}</td>
                                 <td class="text-right">
                                     <div class="flex items-center justify-end gap-1.5">
-                                        <a href="{{ route('admin.users.show', $user) }}" class="btn-ghost sm">Ver</a>
+                                        <a href="{{ route('admin.users.show', $user) }}" class="btn btn-ghost btn-sm">Ver</a>
                                         <span>|</span>
                                         <form method="POST" action="{{ route('admin.users.toggle-active', $user) }}" class="inline">
                                             @csrf
-                                            <button title="{{ $user->is_active ? 'Desativar' : 'Ativar' }}" class="btn-ghost sm">{{ $user->is_active ? 'Desativar' : 'Ativar' }}</button>
+                                            <button title="{{ $user->is_active ? 'Desativar' : 'Ativar' }}" class="btn btn-ghost btn-sm">{{ $user->is_active ? 'Desativar' : 'Ativar' }}</button>
                                         </form>
                                         @if ($user->id !== auth()->id())
                                             <span>|</span>
-                                            <form method="POST" action="{{ route('admin.users.suspend', $user) }}" onsubmit="return confirm('Suspender esta cuenta?');" class="inline">
+                                            <form method="POST" action="{{ route('admin.users.suspend', $user) }}" onsubmit="return confirm('Suspender esta conta?');" class="inline">
                                                 @csrf
-                                                <button title="Suspender" class="btn-danger sm">Suspender</button>
+                                                <button title="Suspender" class="btn btn-danger btn-sm">Suspender</button>
                                             </form>
                                         @endif
                                     </div>

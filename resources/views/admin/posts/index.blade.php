@@ -15,7 +15,7 @@
 
     <div class="card p-5">
         @if ($items->isEmpty())
-            <x-empty-state title="Sin publicaciones" />
+            <x-empty-state title="Sem publicações" />
         @else
             <div class="overflow-x-auto">
                 <table class="table-basic">
@@ -26,7 +26,7 @@
                             <th class="hidden lg:table-cell">Conteúdo</th>
                             <th>Tipo</th>
                             <th>Estado</th>
-                            <th class="text-right">Acciones</th>
+                            <th class="text-right">Ações</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -39,15 +39,15 @@
                                 <td><x-badge :color="$post->status === 'published' ? 'green' : 'red'">{{ $post->status === 'published' ? 'Publicada' : 'Oculta' }}</x-badge></td>
                                 <td class="text-right">
                                     <div class="flex items-center justify-end gap-1.5">
-                                        <a href="{{ route('posts.show', [$post->user->username, $post]) }}" class="btn-ghost sm">Ver</a>
+                                        <a href="{{ route('posts.show', [$post->user->username, $post]) }}" class="btn btn-ghost btn-sm">Ver</a>
                                         <form method="POST" action="{{ route('admin.posts.toggle', $post) }}" class="inline">
                                             @csrf
-                                            <button class="btn-ghost sm">{{ $post->status === 'published' ? 'Ocultar' : 'Mostrar' }}</button>
+                                            <button class="btn btn-ghost btn-sm">{{ $post->status === 'published' ? 'Ocultar' : 'Mostrar' }}</button>
                                         </form>
-                                        <form method="POST" action="{{ route('admin.posts.destroy', $post) }}" onsubmit="return confirm('Eliminar esta publicação de forma permanente?');" class="inline">
+                                        <form method="POST" action="{{ route('admin.posts.destroy', $post) }}" onsubmit="return confirm('Excluir esta publicação de forma permanente?');" class="inline">
                                             @csrf
                                             @method('DELETE')
-                                            <button class="btn-danger sm">Eliminar</button>
+                                            <button class="btn btn-danger btn-sm">Excluir</button>
                                         </form>
                                     </div>
                                 </td>

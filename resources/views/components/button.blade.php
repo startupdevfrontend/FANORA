@@ -13,9 +13,9 @@
     $classes .= match ($size) {
         'xs' => ' btn-xs',
         'sm' => ' btn-sm',
-        'md' => ' px-5 py-2.5 text-sm',
+        'md' => ' btn-md',
         'lg' => ' btn-lg',
-        default => ' px-5 py-2.5 text-sm',
+        default => ' btn-md',
     };
     $classes .= $block ? ' w-full justify-center' : '';
     $classes .= $loading ? ' cursor-wait' : '';

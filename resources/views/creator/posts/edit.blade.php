@@ -2,7 +2,7 @@
 
     <div class="mb-6 flex items-center justify-between">
         <x-page-title>Editar publicação</x-page-title>
-        <a href="{{ route('creator.posts.index') }}" class="btn-ghost sm">Voltar</a>
+        <a href="{{ route('creator.posts.index') }}" class="btn btn-ghost btn-sm">Voltar</a>
     </div>
 
     <form method="POST" action="{{ route('creator.posts.update', $post) }}" enctype="multipart/form-data" class="card p-6">
@@ -32,15 +32,15 @@
                         <li class="group relative aspect-video">
                             <div class="h-full w-full overflow-hidden rounded-xl border border-brand-border bg-brand-surface">
                                 <span class="block h-full w-full text-xs text-brand-muted">
-                                    {{ $media->media_type === 'video' ? '🎬 Vídeo' : '🖼 Imagem' }}
+                                    {{ $media->media_type === 'video' ? 'Vídeo' : 'Imagem' }}
                                 </span>
                             </div>
                             <form method="POST" action="{{ route('creator.posts.media.destroy', [$post, $media]) }}"
-                                  onsubmit="return confirm('Eliminar esta mídia?');"
+                                  onsubmit="return confirm('Excluir esta mídia?');"
                                   class="absolute inset-0 grid place-items-center rounded-xl bg-brand-black/60 opacity-0 transition group-hover:opacity-100">
                                 @csrf
                                 @method('DELETE')
-                                <span class="text-xs font-medium text-white">Eliminar</span>
+                                <span class="text-xs font-medium text-white">Excluir</span>
                             </form>
                         </li>
                     @endforeach
@@ -48,11 +48,11 @@
             </div>
         @endif
 
-        <x-input name="media" type="file" label="Adicionar mais mídia" hint="PNG/JPG/WEBP até 10 MB, MP4/Webm/MOV até 256 MB." multiple />
+        <x-input name="media" type="file" label="Adicionar mais mídia" hint="PNG/JPG/WEBP até 10 MB, MP4/WebM/MOV até 256 MB." multiple />
 
         <div class="mt-6 flex items-center gap-3">
-            <x-button type="submit" variant="primary">Guardar cambios</x-button>
-            <a href="{{ route('creator.posts.index') }}" class="btn-ghost sm">Cancelar</a>
+            <x-button type="submit" variant="primary">Salvar alterações</x-button>
+            <a href="{{ route('creator.posts.index') }}" class="btn btn-ghost btn-sm">Cancelar</a>
         </div>
     </form>
 </x-layouts.dashboard>

@@ -16,14 +16,14 @@
 
     <div class="card p-5">
         @if ($items->isEmpty())
-            <x-empty-state title="Sin assinaturas" />
+            <x-empty-state title="Sem assinaturas" />
         @else
             <div class="overflow-x-auto">
                 <table class="table-basic">
                     <thead>
                         <tr>
                             <th>Assinante</th>
-                            <th>Creator</th>
+                            <th>Criador</th>
                             <th class="text-right">Valor</th>
                             <th>Estado</th>
                             <th>Início</th>

@@ -2,7 +2,7 @@
 
     <div class="mb-6 flex items-center justify-between">
         <x-page-title>Suas publicações</x-page-title>
-        <a href="{{ route('creator.posts.create') }}" class="btn-primary sm">+ Nova publicação</a>
+        <a href="{{ route('creator.posts.create') }}" class="btn btn-primary btn-sm">+ Nova publicação</a>
     </div>
 
     @php
@@ -14,7 +14,7 @@
             title="Sem publicações ainda"
             description="Publique seu primeiro conteúdo para começar a ganhar."
         >
-            <a href="{{ route('creator.posts.create') }}" class="btn-primary sm">Criar publicação</a>
+            <a href="{{ route('creator.posts.create') }}" class="btn btn-primary btn-sm">Criar publicação</a>
         </x-empty-state>
     @else
         <div class="space-y-4">
@@ -33,12 +33,12 @@
                         </div>
 
                         <div class="flex items-center gap-1.5">
-                            <a href="{{ route('creator.posts.edit', $post) }}" class="btn-outline sm">Editar</a>
+                            <a href="{{ route('creator.posts.edit', $post) }}" class="btn btn-outline btn-sm">Editar</a>
 
-                            <form method="POST" action="{{ route('creator.posts.destroy', $post) }}" onsubmit="return confirm('Eliminar esta publicación? No se podrá deshacer.');">
+                            <form method="POST" action="{{ route('creator.posts.destroy', $post) }}" onsubmit="return confirm('Excluir esta publicação? Esta ação não pode ser desfeita.');">
                                 @csrf
                                 @method('DELETE')
-                                <button class="btn-danger sm">Eliminar</button>
+                                <button class="btn btn-danger btn-sm">Excluir</button>
                             </form>
                         </div>
                     </div>

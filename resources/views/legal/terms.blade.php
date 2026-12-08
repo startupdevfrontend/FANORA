@@ -1,118 +1,117 @@
 <x-layouts.app
     title="Termos de Uso"
-    description="Termos e condições que regulan o uso da plataforma FANORA para creators e assinantes."
+    description="Termos e condições que regulam o uso da plataforma FANORA para criadores e assinantes."
 >
     <div class="mx-auto w-full max-w-prose">
         <div class="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-brand-magenta/15 via-transparent to-brand-purple/15 p-8 backdrop-blur-sm">
-            <div class="absolute -top-24 -right-24 h-48 w-48 rounded-full bg-brand-magenta/20 blur-3xl"></div>
-            <div class="absolute -bottom-24 -left-24 h-48 w-48 rounded-full bg-brand-purple/20 blur-3xl"></div>
+            <div class="hero-glow pointer-events-none absolute inset-0" aria-hidden="true"></div>
             <div class="relative">
-                <h1 class="text-3xl font-black tracking-tight text-white sm:text-4xl">Termos de Uso</h1>
-                <p class="mt-3 text-sm text-brand-muted sm:text-base">Última atualização: 1 de janeiro de 2026. Leia atentamente antes de crear una cuenta.</p>
+                <x-page-title>Termos de Uso</x-page-title>
+                <p class="mt-3 text-sm text-brand-muted sm:text-base">Última atualização: 1 de janeiro de 2026. Leia atentamente antes de criar uma conta.</p>
             </div>
         </div>
 
         <div class="card mt-6 p-6 sm:p-8">
-            <h2 class="text-xl font-bold tracking-tight text-white sm:text-2xl">1. Aceptación</h2>
+            <h2 class="text-xl font-bold tracking-tight text-white sm:text-2xl">1. Aceitação</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Al crear una cuenta o utilizar qualquer recurso de FANORA, usted acepta estos Termos de Uso e nossa
-                Política de Privacidade. Si no está de acuerdo, por favor no utilize la plataforma.
+                Ao criar uma conta ou utilizar qualquer recurso da FANORA, você aceita estes Termos de Uso e nossa
+                Política de Privacidade. Se não estiver de acordo, não utilize a plataforma.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">2. Elegibilidad</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">2. Elegibilidade</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                FANORA es una plataforma para mayores de 18 años. Solamente personas mayores de edad podem crear
-                una cuenta, publicar conteúdo ou assinar a creators. Al registrarte confirmas tua maioridade legal.
-                La plataforma pode verificar tua idade em qualquer momento.
+                A FANORA é uma plataforma para maiores de 18 anos. Somente pessoas maiores de idade podem criar
+                uma conta, publicar conteúdo ou assinar criadores. Ao se cadastrar, você confirma sua maioridade legal.
+                A plataforma pode verificar sua idade a qualquer momento.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">3. Cuentas e segurança</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">3. Contas e segurança</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Usted es responsable de mantener la seguridad de su cuenta e credenciales. Non compartas su senha
-                e notifica imediatamente qualquer acceso no autorizado. La cuenta es personal e intransferible.
+                Você é responsável por manter a segurança da sua conta e credenciais. Não compartilhe sua senha
+                e notifique imediatamente qualquer acesso não autorizado. A conta é pessoal e intransferível.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">4. Conteúdo do creator</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">4. Conteúdo do criador</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                El creator es el único responsable por el contenido que publica. FANORA podrá retirar conteúdo que
-                viole estos términos. Está estrictamente proibido publicar material que envolva menores,
-                explotación sexual, violência sexual ou cualquier conteúdo ilegal. Asimismo, el creator no puede
-                publicar conteúdo de terceros sin su autorización.
+                O criador é o único responsável pelo conteúdo que publica. A FANORA poderá remover conteúdo que
+                viole estes termos. É estritamente proibido publicar material que envolva menores,
+                exploração sexual, violência sexual ou qualquer conteúdo ilegal. Da mesma forma, o criador não pode
+                publicar conteúdo de terceiros sem autorização.
             </p>
 
             <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">5. Assinaturas e cobranças</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Las assinaturas son cobradas de forma recorrente mediante el método de pago registrado. Al assinar,
-                autorizas las cobranças periódicas até que cancele a assinatura. El precio se muestra con claridade
-                antes de confirmar la suscripción.
+                As assinaturas são cobradas de forma recorrente pelo método de pagamento cadastrado. Ao assinar,
+                você autoriza as cobranças periódicas até cancelar a assinatura. O preço é exibido com clareza
+                antes de confirmar a assinatura.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">6. Comisión FANORA</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">6. Comissão FANORA</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                FANORA retiene una comisión sobre las cobranças realizadas em la plataforma. La comisión vigente es
-                configurable e siempre será comunicada con transparencia antes de cada cobrança, tanto para creators
+                A FANORA retém uma comissão sobre as cobranças realizadas na plataforma. A comissão vigente é
+                configurável e sempre será comunicada com transparência antes de cada cobrança, tanto para criadores
                 como para assinantes.
             </p>
 
             <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">7. Conduta do usuário</h2>
-            <p class="mt-4 leading-relaxed text-brand-muted">Se espera respeito dentro da comunidad. Está proibido:</p>
+            <p class="mt-4 leading-relaxed text-brand-muted">Espera-se respeito dentro da comunidade. É proibido:</p>
             <ul class="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-brand-muted">
-                <li>Assédio, ameaças o discurso de ódio contra outros usuários o creators.</li>
-                <li>Doxxing o publicación de datos privados sin consentimiento.</li>
-                <li>Spam, bots o manipulación de métricas.</li>
-                <li>Compartir conteúdo exclusivo pagado fuera de la plataforma.</li>
+                <li>Assédio, ameaças ou discurso de ódio contra outros usuários ou criadores.</li>
+                <li>Doxxing ou publicação de dados privados sem consentimento.</li>
+                <li>Spam, bots ou manipulação de métricas.</li>
+                <li>Compartilhar conteúdo exclusivo pago fora da plataforma.</li>
             </ul>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">8. Verificação de creators</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">8. Verificação de criadores</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Los creators podem solicitar verificação de identidad e mayoría de edad para acceder a funciones
-                avanzadas. La verificação requiere la presentación de documentos oficiales e la aprobación manual
-                por parte de la plataforma. La verificación es gratuita.
+                Os criadores podem solicitar verificação de identidade e maioridade para acessar funções
+                avançadas. A verificação requer a apresentação de documentos oficiais e a aprovação manual
+                por parte da plataforma. A verificação é gratuita.
             </p>
 
             <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">9. Moderação e denúncias</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Todo el contenido publicado es moderado, de forma activa e mediante denúncias de los usuarios.
-                Si ves algo que viola estos termos, denuncia usando nosso formulário de
-                <a href="{{ route('contact') }}" class="font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 hover:text-white hover:decoration-white">contato</a>.
+                Todo o conteúdo publicado é moderado, de forma ativa e mediante denúncias dos usuários.
+                Se vir algo que viole estes termos, denuncie usando nosso formulário de
+                <a href="{{ route('contact') }}" class="rounded-sm font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 outline-brand-magenta hover:text-white hover:decoration-white focus-visible:outline-2">contato</a>.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">10. Propiedad intelectual</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">10. Propriedade intelectual</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Los creators mantienen los derechos de su próprio conteúdo. No está permitido descargar, reproducir,
-                distribuir ou reutilizar conteúdo exclusivo sin autorización expresa del creator.
+                Os criadores mantêm os direitos do seu próprio conteúdo. Não é permitido baixar, reproduzir,
+                distribuir ou reutilizar conteúdo exclusivo sem autorização expressa do criador.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">11. Cancelación e reembolsos</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">11. Cancelamento e reembolsos</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Puedes cancear tu assinatura em cualquier momento desde los ajustes de la cuenta, sin penalidades.
-                Los reembolsos se procesan conforme a la legislación aplicable e a las condiciones del método de pago.
+                Você pode cancelar sua assinatura a qualquer momento nas configurações da conta, sem penalidades.
+                Os reembolsos são processados conforme a legislação aplicável e as condições do método de pagamento.
             </p>
 
             <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">12. Privacidade</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Para conocer cómo tratamos sus dados pessoais, finalidades e sus derechos, consulte nuestra
-                <a href="{{ route('privacy') }}" class="font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 hover:text-white hover:decoration-white">Política de Privacidade</a>.
+                Para saber como tratamos seus dados pessoais, finalidades e seus direitos, consulte nossa
+                <a href="{{ route('privacy') }}" class="rounded-sm font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 outline-brand-magenta hover:text-white hover:decoration-white focus-visible:outline-2">Política de Privacidade</a>.
             </p>
 
             <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">13. Responsabilidade da plataforma</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                FANORA actúa como intermediario entre creators e assinantes. La plataforma no es responsable por el
-                conteúdo publicado por terceros, dentro de los límites establecidos por la legislación aplicable,
-                pero actuará com diligencia para retirar conteúdo ilícito.
+                A FANORA atua como intermediária entre criadores e assinantes. A plataforma não é responsável pelo
+                conteúdo publicado por terceiros, dentro dos limites estabelecidos pela legislação aplicável,
+                mas atuará com diligência para remover conteúdo ilícito.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">14. Modificación dos termos</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">14. Modificação dos termos</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Podemos modificar estos termos para melhorar el servicio ou adaptarnos a cambios legales. Los cambios
-                serán notificados com antelación e entrarán em vigor na fecha indicada.
+                Podemos modificar estes termos para melhorar o serviço ou nos adaptarmos a mudanças legais. As mudanças
+                serão notificadas com antecedência e entrarão em vigor na data indicada.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">15. Jurisdicción y contacto</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">15. Jurisdição e contato</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Estos termos se rigen por la legislación aplicable a la plataforma. Para cualquier consulta o
-                controversia, contacta com nós a través de la página de
-                <a href="{{ route('contact') }}" class="font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 hover:text-white hover:decoration-white">contacto</a>.
+                Estes termos são regidos pela legislação aplicável à plataforma. Para qualquer consulta ou
+                controvérsia, entre em contato conosco pela página de
+                <a href="{{ route('contact') }}" class="rounded-sm font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 outline-brand-magenta hover:text-white hover:decoration-white focus-visible:outline-2">contato</a>.
             </p>
         </div>
     </div>

@@ -12,27 +12,27 @@
             <div>
                 <h3 class="text-sm font-bold uppercase tracking-wider text-white/90">Plataforma</h3>
                 <ul class="mt-5 space-y-3 text-sm">
-                    <li><a class="text-brand-muted transition-colors hover:text-brand-magenta" href="{{ route('home') }}">Início</a></li>
-                    <li><a class="text-brand-muted transition-colors hover:text-brand-magenta" href="{{ route('explore') }}">Explorar</a></li>
-                    <li><a class="text-brand-muted transition-colors hover:text-brand-magenta" href="{{ route('register') }}">Criar meu perfil</a></li>
+                    <li><a class="rounded px-0.5 text-brand-muted transition-colors hover:text-brand-magenta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-magenta" href="{{ route('home') }}">Início</a></li>
+                    <li><a class="rounded px-0.5 text-brand-muted transition-colors hover:text-brand-magenta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-magenta" href="{{ route('explore') }}">Explorar</a></li>
+                    <li><a class="rounded px-0.5 text-brand-muted transition-colors hover:text-brand-magenta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-magenta" href="{{ route('register') }}">Criar meu perfil</a></li>
                 </ul>
             </div>
 
             <div>
                 <h3 class="text-sm font-bold uppercase tracking-wider text-white/90">Legal</h3>
                 <ul class="mt-5 space-y-3 text-sm">
-                    <li><a class="text-brand-muted transition-colors hover:text-brand-magenta" href="{{ route('terms') }}">Termos de Uso</a></li>
-                    <li><a class="text-brand-muted transition-colors hover:text-brand-magenta" href="{{ route('privacy') }}">Política de Privacidad</a></li>
-                    <li><a class="text-brand-muted transition-colors hover:text-brand-magenta" href="{{ route('content-policy') }}">Política de Conteúdo</a></li>
-                    <li><a class="text-brand-muted transition-colors hover:text-brand-magenta" href="{{ route('cookies') }}">Cookies</a></li>
+                    <li><a class="rounded px-0.5 text-brand-muted transition-colors hover:text-brand-magenta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-magenta" href="{{ route('terms') }}">Termos de Uso</a></li>
+                    <li><a class="rounded px-0.5 text-brand-muted transition-colors hover:text-brand-magenta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-magenta" href="{{ route('privacy') }}">Política de Privacidade</a></li>
+                    <li><a class="rounded px-0.5 text-brand-muted transition-colors hover:text-brand-magenta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-magenta" href="{{ route('content-policy') }}">Política de Conteúdo</a></li>
+                    <li><a class="rounded px-0.5 text-brand-muted transition-colors hover:text-brand-magenta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-magenta" href="{{ route('cookies') }}">Cookies</a></li>
                 </ul>
             </div>
 
             <div>
                 <h3 class="text-sm font-bold uppercase tracking-wider text-white/90">Ajuda</h3>
                 <ul class="mt-5 space-y-3 text-sm">
-                    <li><a class="text-brand-muted transition-colors hover:text-brand-magenta" href="{{ route('contact') }}">Contato</a></li>
-                    <li><a class="text-brand-muted transition-colors hover:text-brand-magenta" href="https://opencode.ai" rel="nofollow noopener">Suporte</a></li>
+                    <li><a class="rounded px-0.5 text-brand-muted transition-colors hover:text-brand-magenta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-magenta" href="{{ route('contact') }}">Contato</a></li>
+                    <li><a class="rounded px-0.5 text-brand-muted transition-colors hover:text-brand-magenta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-magenta" href="https://opencode.ai" rel="nofollow noopener">Suporte</a></li>
                 </ul>
             </div>
         </div>

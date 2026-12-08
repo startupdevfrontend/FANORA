@@ -5,11 +5,11 @@
     <div class="flex items-center gap-4">
         <x-avatar :path="$creator->profile?->avatar_path" :name="$creator->name" size="lg" />
 
-        <div class="min-w-0">
-            <a href="{{ route('creator.show', $creator->username) }}" class="truncate text-base font-semibold text-white hover:text-brand-magenta">
+        <div class="min-w-0 flex-1">
+            <a href="{{ route('creator.show', $creator->username) }}" class="block max-w-full truncate text-base font-semibold text-white hover:text-brand-magenta focus-visible:rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-magenta">
                 {{ $profile?->display_name ?? $creator->name }}
             </a>
-            <p class="text-sm text-brand-muted">{{ $creator->username }}</p>
+            <p class="truncate text-sm text-brand-muted">{{ $creator->username }}</p>
             <div class="mt-1 flex flex-wrap gap-1.5">
                 @foreach ($profile?->categories ?? [] as $category)
                     <x-badge>{{ $category->name }}</x-badge>
@@ -35,6 +35,6 @@
             </x-badge>
         @endif
 
-        <a href="{{ route('creator.show', $creator->username) }}" class="btn-outline sm">Ver perfil</a>
+        <a href="{{ route('creator.show', $creator->username) }}" class="btn btn-outline btn-sm shrink-0">Ver perfil</a>
     </div>
 </div>

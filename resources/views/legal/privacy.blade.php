@@ -1,103 +1,102 @@
 <x-layouts.app
     title="Privacidade"
-    description="Política de Privacidade de FANORA: cómo recopilamos, tratamos e protegemos sus datos pessoais."
+    description="Política de Privacidade da FANORA: como coletamos, tratamos e protegemos seus dados pessoais."
 >
     <div class="mx-auto w-full max-w-prose">
         <div class="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-brand-magenta/15 via-transparent to-brand-purple/15 p-8 backdrop-blur-sm">
-            <div class="absolute -top-24 -right-24 h-48 w-48 rounded-full bg-brand-magenta/20 blur-3xl"></div>
-            <div class="absolute -bottom-24 -left-24 h-48 w-48 rounded-full bg-brand-purple/20 blur-3xl"></div>
+            <div class="hero-glow pointer-events-none absolute inset-0" aria-hidden="true"></div>
             <div class="relative">
-                <h1 class="text-3xl font-black tracking-tight text-white sm:text-4xl">Política de Privacidade</h1>
+                <x-page-title>Política de Privacidade</x-page-title>
                 <p class="mt-3 text-sm text-brand-muted sm:text-base">Última atualização: 1 de janeiro de 2026.</p>
             </div>
         </div>
 
         <div class="card mt-6 p-6 sm:p-8">
-            <h2 class="text-xl font-bold tracking-tight text-white sm:text-2xl">1. Controlador de datos</h2>
+            <h2 class="text-xl font-bold tracking-tight text-white sm:text-2xl">1. Controlador de dados</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                FANORA es el controlador de los datos pessoais tratados a través de esta plataforma. Para qualquer
-                questão relacionada com el tratamiento de tus datos, puedes contactar com nós en
-                <a href="{{ route('contact') }}" class="font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 hover:text-white hover:decoration-white">contacto</a>.
+                A FANORA é o controlador dos dados pessoais tratados por meio desta plataforma. Para qualquer
+                questão relacionada ao tratamento dos seus dados, você pode entrar em contato conosco em
+                <a href="{{ route('contact') }}" class="rounded-sm font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 outline-brand-magenta hover:text-white hover:decoration-white focus-visible:outline-2">contato</a>.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">2. Datos que recopilamos</h2>
-            <p class="mt-4 leading-relaxed text-brand-muted">Recopilamos únicamente los datos necesários para el funcionamento del servicio:</p>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">2. Dados que coletamos</h2>
+            <p class="mt-4 leading-relaxed text-brand-muted">Coletamos apenas os dados necessários para o funcionamento do serviço:</p>
             <ul class="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-brand-muted">
-                <li>Datos de registro: nome, usuário, e-mail, fecha de nascimento y senha encriptada.</li>
-                <li>Datos de perfil: biografía, avatar, conteúdo publicado e configuración.</li>
-                <li>Datos de pago: gestionados por el gateway de pago, FANORA no almacena números de tarjeta.</li>
-                <li>Datos técnicos: dirección IP, navegador y uso básico de la plataforma.</li>
+                <li>Dados de cadastro: nome, usuário, e-mail, data de nascimento e senha criptografada.</li>
+                <li>Dados de perfil: biografia, avatar, conteúdo publicado e configurações.</li>
+                <li>Dados de pagamento: gerenciados pelo gateway de pagamento; a FANORA não armazena números de cartão.</li>
+                <li>Dados técnicos: endereço IP, navegador e uso básico da plataforma.</li>
             </ul>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">3. Finalidad y base legal</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">3. Finalidade e base legal</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Tratamos tus datos conforme a la Ley General de Protección de Datos (LGPD) con las siguientes bases
-                legales: ejecución del contrato (crear la cuenta, gestionar assinaturas), consentimiento expreso
-                (tratamiento de datos opcionales) e obligación legal (verificação de mayoría de edad y prevención
+                Tratamos seus dados conforme a Lei Geral de Proteção de Dados (LGPD) com as seguintes bases
+                legais: execução do contrato (criar a conta, gerenciar assinaturas), consentimento expresso
+                (tratamento de dados opcionais) e obrigação legal (verificação de maioridade e prevenção
                 de fraude).
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">4. Consentimiento</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">4. Consentimento</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                FANORA mantiene un registro de consentimentos: cuándo se concedió, su finalidad y su versión.
-                Puedes retirar tu consentimiento em cualquier momento, salvo cuando el tratamiento sea necesario
-                para obligations legales o contractuales.
+                A FANORA mantém um registro de consentimentos: quando foi concedido, sua finalidade e sua versão.
+                Você pode retirar seu consentimento a qualquer momento, exceto quando o tratamento for necessário
+                para obrigações legais ou contratuais.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">5. Datos sensíveis y documentos de verificação</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">5. Dados sensíveis e documentos de verificação</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Los documentos enviados para la verificação de identity (DNI, passaporte o similar) se tratan como
-                datos sensibles. Se almacenan com acesso restringido durante el tiempo estrictamente necessário
-                para la verificação y luego se eliminan, aplicando el principio de retenção mínima.
+                Os documentos enviados para a verificação de identidade (DNI, passaporte ou similar) são tratados como
+                dados sensíveis. São armazenados com acesso restrito durante o tempo estritamente necessário
+                para a verificação e depois excluídos, aplicando o princípio da retenção mínima.
             </p>
 
             <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">6. Cookies</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Utilizamos cookies esenciales para el funcionamiento de la sesión y, en el futuro, cookies de
-                preferencias. Consulte nuestra
-                <a href="{{ route('cookies') }}" class="font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 hover:text-white hover:decoration-white">política de cookies</a>
-                para más detalles.
+                Utilizamos cookies essenciais para o funcionamento da sessão e, no futuro, cookies de
+                preferências. Consulte nossa
+                <a href="{{ route('cookies') }}" class="rounded-sm font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 outline-brand-magenta hover:text-white hover:decoration-white focus-visible:outline-2">política de cookies</a>
+                para mais detalhes.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">7. Comunicación con terceros</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">7. Comunicação com terceiros</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Para procesar pagos utilizamos un gateway de pago que actúa como encargado de tratamiento. Solo se
-                comparte la información necessária para completar la transacción; FANORA nunca recibe ni almacena
-                datos completos de tarjetas.
+                Para processar pagamentos utilizamos um gateway de pagamento que atua como operador de tratamento. Só é
+                compartilhada a informação necessária para concluir a transação; a FANORA nunca recebe nem armazena
+                dados completos de cartões.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">8. Derechos del titular</h2>
-            <p class="mt-4 leading-relaxed text-brand-muted">Como titular de los datos, tienes derecho a:</p>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">8. Direitos do titular</h2>
+            <p class="mt-4 leading-relaxed text-brand-muted">Como titular dos dados, você tem direito a:</p>
             <ul class="mt-4 list-disc space-y-2 pl-6 leading-relaxed text-brand-muted">
-                <li><strong class="font-semibold text-white">Acceso</strong>: solicitar una copia de tus datos.</li>
-                <li><strong class="font-semibold text-white">Rectificación</strong>: corregir datos inexactos.</li>
-                <li><strong class="font-semibold text-white">Supresión</strong>: solicitar la eliminación de tus datos.</li>
-                <li><strong class="font-semibold text-white">Portabilidad</strong>: recibir tus datos em formato legível.</li>
+                <li><strong class="font-semibold text-white">Acesso</strong>: solicitar uma cópia dos seus dados.</li>
+                <li><strong class="font-semibold text-white">Retificação</strong>: corrigir dados inexatos.</li>
+                <li><strong class="font-semibold text-white">Supressão</strong>: solicitar a exclusão dos seus dados.</li>
+                <li><strong class="font-semibold text-white">Portabilidade</strong>: receber seus dados em formato legível.</li>
             </ul>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">9. Eliminación de cuenta</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">9. Exclusão de conta</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Puedes solicitar la eliminación de tu cuenta desde los ajustes. Una vez eliminada, tu perfil y tu
-                conteúdo público dejarán de ser visibles y tus datos pessoais se borrarán, salvo conservación
-                obligatoria por ley.
+                Você pode solicitar a exclusão da sua conta nas configurações. Depois de excluída, seu perfil e seu
+                conteúdo público deixarão de ser visíveis e seus dados pessoais serão apagados, salvo conservação
+                obrigatória por lei.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">10. Seguridad</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">10. Segurança</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Aplicamos medidas técnicas e organizativas para proteger tus datos: encriptación de senhas,
-                conexión segura (HTTPS), controle de acesso basado en roles y auditorías periódicas.
+                Aplicamos medidas técnicas e organizativas para proteger seus dados: criptografia de senhas,
+                conexão segura (HTTPS), controle de acesso baseado em papéis e auditorias periódicas.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">11. Conservación de datos</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">11. Conservação de dados</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Conservamos los datos solo durante el tempo necessário: datos de la cuenta mientras esté activa,
-                datos de pago según la legislación fiscal y registros técnicos por um período limitado.
+                Conservamos os dados apenas durante o tempo necessário: dados da conta enquanto estiver ativa,
+                dados de pagamento conforme a legislação fiscal e registros técnicos por um período limitado.
             </p>
 
-            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">12. Contacto</h2>
+            <h2 class="mt-10 text-xl font-bold tracking-tight text-white sm:text-2xl">12. Contato</h2>
             <p class="mt-4 leading-relaxed text-brand-muted">
-                Para ejercer tus derechos o resolver cualquier questão de privacidade, utiliza el
-                <a href="{{ route('contact') }}" class="font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 hover:text-white hover:decoration-white">formulário de contato</a>.
+                Para exercer seus direitos ou resolver qualquer questão de privacidade, utilize o
+                <a href="{{ route('contact') }}" class="rounded-sm font-medium text-brand-magenta underline decoration-brand-magenta/40 underline-offset-2 outline-brand-magenta hover:text-white hover:decoration-white focus-visible:outline-2">formulário de contato</a>.
             </p>
         </div>
     </div>

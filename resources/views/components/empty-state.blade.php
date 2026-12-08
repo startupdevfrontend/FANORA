@@ -22,7 +22,7 @@
     <div class="pointer-events-none absolute -bottom-24 right-0 h-56 w-56 rounded-full bg-brand-purple/10 blur-3xl"></div>
 
     <div class="relative">
-        <span class="absolute inset-0 animate-pulse rounded-[2.5rem] bg-gradient-to-br from-brand-magenta/20 to-brand-purple/20 blur-xl"></span>
+        <span class="absolute inset-0 animate-pulse motion-reduce:animate-none rounded-[2.5rem] bg-gradient-to-br from-brand-magenta/20 to-brand-purple/20 blur-xl"></span>
         <span class="relative grid h-28 w-28 place-items-center rounded-[2.5rem] border border-brand-border bg-gradient-to-br from-brand-card to-brand-card/60 shadow-2xl shadow-black/20 text-brand-magenta/80">
             @if ($emoji)
                 <span class="text-6xl leading-none">{{ $emoji }}</span>

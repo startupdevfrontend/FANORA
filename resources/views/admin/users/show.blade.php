@@ -12,8 +12,8 @@
                 <h1 class="text-xl font-bold">{{ $user->name }}</h1>
                 <p class="text-brand-muted">{{ $user->username }} — {{ $user->email }}</p>
                 <div class="mt-2 flex gap-2">
-                    <x-badge :color="$user->creatorProfile ? 'magenta' : 'neutral'">{{ $user->creatorProfile ? 'Creator' : 'Usuário' }}</x-badge>
-                    <x-badge :color="$user->isAdmin() ? 'purple' : 'neutral'">{{ $user->role->label() }}</x-badge>
+                    <x-badge :color="$user->creatorProfile ? 'magenta' : 'neutral'">{{ $user->creatorProfile ? 'Criador' : 'Usuário' }}</x-badge>
+                    <x-badge :color="$user->isAdmin() ? 'magenta' : 'neutral'">{{ $user->role->label() }}</x-badge>
                     <x-badge :color="$user->is_active ? 'green' : 'red'">{{ $user->is_active ? 'Ativo' : 'Desativado' }}</x-badge>
                 </div>
             </div>
@@ -24,8 +24,8 @@
                 <h2 class="text-lg font-semibold">Perfil de creator</h2>
                 <dl class="mt-3 grid grid-cols-2 gap-y-2 text-sm">
                     <dt class="text-brand-muted">Nome público</dt>
-                    <dd>{{ $user->creatorProfile->display_name ?? 'Sin nombre' }}</dd>
-                    <dt class="text-brand-muted">Prezo assinatura</dt>
+                    <dd>{{ $user->creatorProfile->display_name ?? 'Sem nome' }}</dd>
+                    <dt class="text-brand-muted">Preço da assinatura</dt>
                     <dd>{{ $user->creatorProfile->priceReais() ?: '—' }} </dd>
                     <dt class="text-brand-muted">Verificação</dt>
                     <dd><x-badge :color="$user->creatorProfile->verification_status === 'approved' ? 'green' : 'yellow'">{{ $user->creatorProfile->verification_status }}</x-badge></dd>
@@ -38,11 +38,11 @@
         @endif
 
         <div class="card p-5 lg:col-span-3">
-            <h2 class="text-lg font-semibold">Consentimientos</h2>
+            <h2 class="text-lg font-semibold">Consentimentos</h2>
 
             <table class="table-basic mt-3">
                 <thead>
-                    <tr><th>Tipo</th><th>Versão</th><th>Aceptado el</th><th>IP origem</th></tr>
+                    <tr><th>Tipo</th><th>Versão</th><th>Aceito em</th><th>IP origem</th></tr>
                 </thead>
                 <tbody>
                     @forelse ($user->consents as $consent)
@@ -53,14 +53,14 @@
                             <td>{{ $consent->source_ip ?? '—' }}</td>
                         </tr>
                     @empty
-                        <tr><td colspan="4" class="text-center text-sm text-brand-muted">Sin consentimientos.</td></tr>
+                        <tr><td colspan="4" class="text-center text-sm text-brand-muted">Sem consentimentos.</td></tr>
                     @endforelse
                 </tbody>
             </table>
         </div>
 
         <div class="card p-5 lg:col-span-3">
-            <h2 class="text-lg font-semibold text-red-300">Acciones</h2>
+            <h2 class="text-lg font-semibold text-red-300">Ações</h2>
 
             <div class="mt-3 flex flex-wrap gap-3">
                 <form method="POST" action="{{ route('admin.users.toggle-active', $user) }}">

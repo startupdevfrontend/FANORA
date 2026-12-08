@@ -1,4 +1,4 @@
-<x-layouts.dashboard title="Creators — FANORA" admin="true" :active="'creators'">
+<x-layouts.dashboard title="Criadores — FANORA" admin="true" :active="'creators'">
 
     <div class="mb-6 flex items-center justify-between">
         <x-page-title>Verificação de creators</x-page-title>
@@ -16,18 +16,18 @@
 
     <div class="card p-5">
         @if ($items->isEmpty())
-            <x-empty-state title="Sin solicitudes" />
+            <x-empty-state title="Sem solicitações" />
         @else
             <div class="overflow-x-auto">
                 <table class="table-basic">
                     <thead>
                         <tr>
                             <th>#</th>
-                            <th>Usuario</th>
+                            <th>Usuário</th>
                             <th class="hidden sm:table-cell">Documento</th>
-                            <th class="hidden sm:table-cell">Solicitado el</th>
+                            <th class="hidden sm:table-cell">Solicitado em</th>
                             <th class="text-right">Estado</th>
-                            <th class="text-center">Acción</th>
+                            <th class="text-center">Ação</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -44,7 +44,7 @@
                                 <td class="hidden sm:table-cell text-sm text-brand-muted">{{ $verification->document_type ?: '—' }}</td>
                                 <td class="hidden sm:table-cell text-sm text-brand-muted">{{ $verification->submitted_at?->format('d/m/Y') ?? '—' }}</td>
                                 <td class="text-right"><x-badge :color="match ($verification->status) { 'pending' => 'yellow', 'approved' => 'green', 'rejected' => 'red', default => 'neutral' }">{{ $verification->status->label() }}</x-badge></td>
-                                <td class="text-center"><a href="{{ route('admin.creators.show', $verification) }}" class="btn-ghost sm">Revisar</a></td>
+                                <td class="text-center"><a href="{{ route('admin.creators.show', $verification) }}" class="btn btn-ghost btn-sm">Revisar</a></td>
                             </tr>
                         @endforeach
                     </tbody>
